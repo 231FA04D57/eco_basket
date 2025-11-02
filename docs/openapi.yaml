@@ -1,0 +1,33 @@
+openapi: 3.0.0
+info:
+  title: EcoBasket API
+  version: 0.1.0
+servers:
+  - url: http://localhost:5000
+paths:
+  /api/auth/signup:
+    post:
+      summary: Signup
+  /api/auth/login:
+    post:
+      summary: Login
+  /api/products:
+    get:
+      summary: List products
+    post:
+      summary: Create product (admin)
+  /api/products/{id}:
+    get:
+      summary: Get product
+  /api/cart/checkout:
+    post:
+      summary: Checkout
+  /api/orders:
+    get:
+      summary: List user orders
+  /api/orders/{id}:
+    get:
+      summary: Order details
+  /api/orders/{id}/status:
+    post:
+      summary: Admin update status

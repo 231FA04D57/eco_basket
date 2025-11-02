@@ -1,0 +1,9 @@
+{
+  "info": {"name": "EcoBasket", "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"},
+  "item": [
+    {"name":"Signup","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"url":{"raw":"{{base}}/api/auth/signup","host":["{{base}}"],"path":["api","auth","signup"]},"body":{"mode":"raw","raw":"{\n  \"name\": \"Test\",\n  \"email\": \"test@example.com\",\n  \"password\": \"Password1!\"\n}"}}},
+    {"name":"Login","request":{"method":"POST","header":[{"key":"Content-Type","value":"application/json"}],"url":{"raw":"{{base}}/api/auth/login","host":["{{base}}"],"path":["api","auth","login"]},"body":{"mode":"raw","raw":"{\n  \"email\": \"test@example.com\",\n  \"password\": \"Password1!\"\n}"}}},
+    {"name":"Products","request":{"method":"GET","url":{"raw":"{{base}}/api/products","host":["{{base}}"],"path":["api","products"]}}}
+  ],
+  "variable": [{"key":"base","value":"http://localhost:5000"}]
+}
